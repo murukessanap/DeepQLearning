@@ -1,0 +1,1 @@
+It is a Deep Q Learning algorithm for CartPole Open AI gym game. The learned weights excels in the game with full score 500. You can run the infer program to see how the learned weights work. DQN program is to train those weights.
